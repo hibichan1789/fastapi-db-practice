@@ -1,0 +1,17 @@
+# --絶対あげたらだめ(セキュリティ)--
+.env*
+**/.env*
+
+# --python--
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+
+!*/database/
+*/database/*
+!*/database/.gitkeep
+
+.DS_Store
+Thumbs.db
+.vscode/

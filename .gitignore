@@ -8,9 +8,9 @@ __pycache__/
 .pytest_cache/
 
 
-!*/database/
-*/database/*
-!*/database/.gitkeep
+database/*
+!.gitkeep
+
 
 .DS_Store
 Thumbs.db
